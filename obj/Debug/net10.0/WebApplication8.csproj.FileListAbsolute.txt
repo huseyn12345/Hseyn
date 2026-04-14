@@ -104,3 +104,4 @@ C:\Users\hp\source\repos\WebApplication8\WebApplication8\obj\Debug\net10.0\refin
 C:\Users\hp\source\repos\WebApplication8\WebApplication8\obj\Debug\net10.0\WebApplication8.pdb
 C:\Users\hp\source\repos\WebApplication8\WebApplication8\obj\Debug\net10.0\WebApplication8.genruntimeconfig.cache
 C:\Users\hp\source\repos\WebApplication8\WebApplication8\obj\Debug\net10.0\ref\WebApplication8.dll
+C:\Users\hp\source\repos\WebApplication8\WebApplication8\obj\Debug\net10.0\WebApplication8.sourcelink.json
